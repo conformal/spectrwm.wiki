@@ -48,7 +48,6 @@ Following are a few screenshots of spectrwm in action.
 * add switch between 2 windows (like alt-tab)
 * add search for window function
 * add identify window function
-* switch spectrwm from Xlib to XCB
 * make a floating stack mechanism
 
 Please read the man pages for a more detailed explanation.
