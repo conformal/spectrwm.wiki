@@ -53,7 +53,7 @@ Following are a few screenshots of spectrwm in action.
 Please read the man pages for a more detailed explanation.
 
 == OSX ==
-[[Osx.png|width=300px|align=right]]
+[[Osx.png|width=300px|alt=OSX Screenshot]]
 
 A port to OSX was created to make OSX useful for UNIX people. Following are the compilation and installation steps.
 
@@ -108,7 +108,7 @@ Set the X11 preferences of OSX to the following:
 [[Osx5.png]]
 
 == Windows/Cygwin ==
-[[Cygwin.png|width=300px|align=right|alt=Cygwin screenshot]]
+[[Cygwin.png|width=300px|alt=Cygwin Screenshot]]
 
 A port to Windows/cygwin was created to make Windows useful for UNIX people. Following are the compilation and installation steps.
 
