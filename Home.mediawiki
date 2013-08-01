@@ -103,9 +103,9 @@ exec spectrwm
 </pre>
 Set the X11 preferences of OSX to the following:
 
-[[Osx1.png]] [[Osx2.png]]
-[[Osx3.png]] [[Osx4.png]]
-[[Osx5.png]]
+[[Osx1.png|width=400px]] [[Osx2.png|width=400px]]
+[[Osx3.png|width=400px]] [[Osx4.png|width=400px]]
+[[Osx5.png|width=400px]]
 
 == Windows/Cygwin ==
 [[Cygwin.png|width=300px|alt=Cygwin Screenshot]]
