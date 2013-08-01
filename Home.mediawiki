@@ -108,7 +108,7 @@ Set the X11 preferences of OSX to the following:
 [[Osx5.png]]
 
 == Windows/Cygwin ==
-[[Cygwin.png|300px|thumb|right|Cygwin screenshot]]
+[[Cygwin.png|width=300px|align=right|alt=Cygwin screenshot]]
 
 A port to Windows/cygwin was created to make Windows useful for UNIX people. Following are the compilation and installation steps.
 
