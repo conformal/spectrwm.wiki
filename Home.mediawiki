@@ -53,7 +53,7 @@ Following are a few screenshots of spectrwm in action.
 Please read the man pages for a more detailed explanation.
 
 == OSX ==
-[[Osx.png|thumb|right|OSX screenshot]]
+[[Osx.png|width=300px|align=right|alt=OSX screenshot]]
 
 A port to OSX was created to make OSX useful for UNIX people. Following are the compilation and installation steps.
 
