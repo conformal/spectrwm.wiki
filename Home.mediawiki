@@ -18,11 +18,11 @@ and it is released under the ISC license. Patches can be accepted provided they 
 
 Following are a few screenshots of spectrwm in action.
 
-<a href="Scrotwm1.png">[[Scrotwm1.png|width=400px|alt=Vertical stack]]</a>
-<a href="Scrotwm2.png">[[Scrotwm2.png|width=400px|alt=Horizontal stack]]</a>
-<a href="Scrotwm3.png">[[Scrotwm3.png|width=400px|alt=Horizontal stack]]</a>
-<a href="Scrotwm4.png">[[Scrotwm4.png|width=400px|alt=Vertical stack with floater and extra window in master area]]</a>
-<a href="Scrotwm5.png">[[Scrotwm5.png|width=400px|alt=mplayer, resized and moved]]</a>
+<a href="wiki/Scrotwm1.png">[[Scrotwm1.png|width=400px|alt=Vertical stack]]</a>
+<a href="wiki/Scrotwm2.png">[[Scrotwm2.png|width=400px|alt=Horizontal stack]]</a>
+<a href="wiki/Scrotwm3.png">[[Scrotwm3.png|width=400px|alt=Horizontal stack]]</a>
+<a href="wiki/Scrotwm4.png">[[Scrotwm4.png|width=400px|alt=Vertical stack with floater and extra window in master area]]</a>
+<a href="wiki/Scrotwm5.png">[[Scrotwm5.png|width=400px|alt=mplayer, resized and moved]]</a>
 
 == Major features ==
 * Dynamic xrandr & xinerama support (multi screen)
@@ -53,7 +53,7 @@ Following are a few screenshots of spectrwm in action.
 Please read the man pages for a more detailed explanation.
 
 == OSX ==
-[[Osx.png|width=300px|alt=OSX Screenshot]]
+<a href="wiki/Osx.png">[[Osx.png|width=400px|alt=OSX Screenshot]]</a>
 
 A port to OSX was created to make OSX useful for UNIX people. Following are the compilation and installation steps.
 
@@ -108,7 +108,7 @@ Set the X11 preferences of OSX to the following:
 [[Osx5.png|width=400px]]
 
 == Windows/Cygwin ==
-<a href="Cygwin.png">[[Cygwin.png|width=400px|alt=Cygwin Screenshot]]</a>
+<a href="wiki/Cygwin.png">[[Cygwin.png|width=400px|alt=Cygwin Screenshot]]</a>
 
 A port to Windows/cygwin was created to make Windows useful for UNIX people. Following are the compilation and installation steps.
 
