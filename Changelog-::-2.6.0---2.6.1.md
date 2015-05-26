@@ -2,7 +2,7 @@
 * Improve English man page.
 * Improve Linux Makefile.
 
-Jean-Philippe Ouellet (2):
+**Jean-Philippe Ouellet (2):**
 * fix typo s/fallowing/following/
 * Fix bug in baraction.sh that causes bar text to flicker every 20s.
 
