@@ -11,6 +11,8 @@ spectrwm is a beautiful pearl! For it too, was created by grinding irritation. N
 [http://www.openbsd.org OpenBSD]
 fashion (put up, or hack up) a brand new window manager was whooped up to serve no other purpose than to obey its masters. It is released under the ISC license [[#license|(see below)]]. Patches can be accepted provided they are ISC licensed as well.
 
+You can and come chat with us on IRC.  We use https://www.oftc.net/ channel #spectrwm.
+
 Following are a few screenshots of spectrwm in action.
 
 <a href="wiki/Scrotwm1.png">[[Scrotwm1.png|width=400px|alt=Vertical stack]]</a>
