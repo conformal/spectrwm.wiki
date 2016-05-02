@@ -1,4 +1,3 @@
-== OSX ==
 <a href="wiki/Osx.png">[[Osx.png|width=400px|alt=OSX Screenshot]]</a>
 
 A port to OSX was created to make OSX useful for UNIX people. Following are the compilation and installation steps.
