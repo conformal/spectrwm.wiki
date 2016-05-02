@@ -43,7 +43,7 @@ Following are a few screenshots of spectrwm in action.
 * User definable quirk bindings
 * User definable key bindings to launch applications
 * Multi OS support (*BSD, Linux, OSX, Windows/cygwin) 
-* Reparenting
+* Reparenting window manager
 
 == To-do ==
 * make a floating stack mechanism
