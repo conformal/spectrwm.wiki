@@ -1,0 +1,1 @@
+* spectrwm is now a reparenting window manager.
