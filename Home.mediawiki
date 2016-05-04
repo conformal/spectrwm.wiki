@@ -1,1 +1,1 @@
-[https://github.com/conformal/spectrwm See README.md]
+[https://github.com/conformal/spectrwm#readme See README.md]
