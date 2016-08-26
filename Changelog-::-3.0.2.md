@@ -1,0 +1,1 @@
+Release notes: https://github.com/conformal/spectrwm/releases/tag/SPECTRWM_3_0_2
