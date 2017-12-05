@@ -16,3 +16,5 @@ services.xserver.enable = true;
 # Enable spectrwm tiling window manager
 services.xserver.windowManager.spectrwm.enable = true;
 ```
+### macOS
+Please see [here](https://github.com/conformal/spectrwm/wiki/OSX)
