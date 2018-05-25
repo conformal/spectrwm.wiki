@@ -25,10 +25,17 @@ To compile spectrwm on OSX 10.5 edit the Makefile and replace:
 libswmhack.so.$(LVERS): swm_hack.so
 	$(CC) -shared -fpic -o libswmhack.so.$(LVERS) $(LDADD) swm_hack.so
 </pre>
+
 With:
 <pre>
 libswmhack.so.$(LVERS): swm_hack.so
 	$(CC) -shared -bundle -fpic -o libswmhack.so.$(LVERS) $(LDADD) swm_hack.so
+</pre>
+
+Or if you get clang errors:
+<pre>
+libswmhack.so.$(LVERS): swm_hack.so
+	$(CC) -bundle -fpic -o libswmhack.so.$(LVERS) $(LDADD) swm_hack.so
 </pre>
 Install spectrwm:
 <pre>
