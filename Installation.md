@@ -16,6 +16,14 @@ bar_font = xos4 Terminus:pixelsize=14:antialias=true
 
 For more details see also issue #193
 
+### Debian / Ubuntu
+
+Install using:
+
+``` bash
+# apt-get install spectrwm
+```
+
 ### Nixos
 Add these lines to your `/etc/nixos/configuration.nix` file:
 ```
