@@ -2,13 +2,13 @@
 
 _tbd_
 
-### Archlinux
+### Arch Linux
 Use this command in the terminal:
 ``` bash
 pacman -S spectrwm
 ```
 
-As some configuration in Archlinux has changed recently edit your local .spectrwm.conf file to set bar_font similar like this:
+As some configuration in Arch Linux has changed recently edit your local .spectrwm.conf file to set bar_font like this:
 ```
 bar_font = xos4 Terminus:pixelsize=14:antialias=true
 ```
@@ -21,10 +21,10 @@ For more details see also issue #193
 Install using:
 
 ``` bash
-# apt-get install spectrwm
+apt-get install spectrwm
 ```
 
-### Nixos
+### NixOS
 Add these lines to your `/etc/nixos/configuration.nix` file:
 ```
 # Enable the X11 window system (in case you don't have this already)
