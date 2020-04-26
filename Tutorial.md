@@ -68,7 +68,7 @@ etc. The outlier here is M-S-0 which jumps to workspace 10.
 # Common tricks
 
 1. **Control Key**
-Since spectrwm does not use the Control key by default, the Control key is particularly useful for custom keybindings, especially when combined with spectrwm's ability to define custom 'programs.' For example, see (2) **Keyboard Layout Switching.**
+Since spectrwm does not have the Control key bound to anything by default, the Control key is useful for custom keybindings, perhaps especially when combined with spectrwm's ability to define custom 'programs.' For example, see (2) **Keyboard Layout Switching.**
 
 2. **Keyboard Layout Switching** 
 An easy way to enable automatic keyboard layout switching in spectrwm is by pairing spectrwm's unique ability to define custom 'programs' with `setxkbmap`. For example, to allow easy switching between Greek and English (US) by toggling MOD+Control+1/2, one might set the following in his/her ~/.spectrwm.conf:
