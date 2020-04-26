@@ -73,29 +73,41 @@ Since spectrwm does not use the Control key by default, the Control key is parti
 2. **Keyboard Layout Switching** 
 An easy way to enable automatic keyboard layout switching in spectrwm is by pairing spectrwm's unique ability to define custom 'programs' with `setxkbmap`. For example, to allow easy switching between Greek and English (US) by toggling MOD+Control+1/2, one might set the following in his/her ~/.spectrwm.conf:
 
-program[key_layout_gr]  = setxkbmap gr
-bind[key_layout_gr]     = MOD+Control+2
+`program[key_layout_gr]  = setxkbmap gr`
 
-program[key_layout_us]  = setxkbmap us
-bind[key_layout_us]     = MOD+Control+1
+`bind[key_layout_gr]     = MOD+Control+2`
+
+
+`program[key_layout_us]  = setxkbmap us`
+
+`bind[key_layout_us]     = MOD+Control+1`
 
 3. **Laptop Bindings: Audio Keys + Display Backlight Controls**
 In GNU/Linux (tested in bare Debian 10), the following bindings should enable the use of media keys and backlight controls on most laptops (tested on a basic 2018-2019 HP model). Requirements: `xbindkeys` (for all bindings), `pulseaudio` (for sound controls), and `xbacklight` (for backlight controls). `xbacklight` may require manual configuration; check your OS's/distribution's documentation for details.
 
-program[sound_increase] =       pactl set-sink-volume @DEFAULT_SINK@ +10%
-bind[sound_increase]    =       XF86AudioRaiseVolume
+`program[sound_increase] =       pactl set-sink-volume @DEFAULT_SINK@ +10%`
 
-program[sound_decrease] =       pactl set-sink-volume @DEFAULT_SINK@ -10%
-bind[sound_decrease]    =       XF86AudioLowerVolume
+`bind[sound_increase]    =       XF86AudioRaiseVolume`
 
-program[sound_mute] =       pactl set-sink-mute @DEFAULT_SINK@ toggle
-bind[sound_mute]    =       XF86AudioMute
 
-program[brightness_increase] =       xbacklight -inc 10
-bind[brightness_increase]    =       XF86MonBrightnessUp
+`program[sound_decrease] =       pactl set-sink-volume @DEFAULT_SINK@ -10%`
 
-program[brightness_decrease] =       xbacklight -dec 10
-bind[brightness_decrease]    =       XF86MonBrightnessDown
+`bind[sound_decrease]    =       XF86AudioLowerVolume`
+
+
+`program[sound_mute] =       pactl set-sink-mute @DEFAULT_SINK@ toggle`
+
+`bind[sound_mute]    =       XF86AudioMute`
+
+
+`program[brightness_increase] =       xbacklight -inc 10`
+
+`bind[brightness_increase]    =       XF86MonBrightnessUp`
+
+
+`program[brightness_decrease] =       xbacklight -dec 10`
+
+`bind[brightness_decrease]    =       XF86MonBrightnessDown`
 
 
 # Pitfalls
