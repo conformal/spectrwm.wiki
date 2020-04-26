@@ -1,7 +1,7 @@
 # Getting started
 
 The hardest thing in spectrwm is getting started.  You start it, and suddenly
-you are looking at a blank screen. Now what?  Where is my terminal?
+you are looking at a blank screen. Now what?  Where is the terminal?
 
 Fear not!  Press Windows/Apple key + Shift + Enter, and voilà! There she is -- a
 magnificent terminal. If that did not work, then you probably have to press
