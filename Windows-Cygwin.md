@@ -1,6 +1,6 @@
 <a href="wiki/Cygwin.png">[[Cygwin.png|width=400px|alt=Cygwin Screenshot]]</a>
 
-A port to Windows/cygwin was created to make Windows useful for UNIX people. Following are the compilation and installation steps.
+A port to Windows/[cygwin](https://linkify.me/WdsQT9I) was created to make Windows useful for UNIX people. Following are the compilation and installation steps.
 
 Compile spectrwm from the linux directory of the snapshot:
 <pre>
