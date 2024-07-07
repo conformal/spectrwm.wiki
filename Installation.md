@@ -5,7 +5,7 @@ _tbd_
 ### Arch Linux
 Use this command in the terminal:
 ``` bash
-pacman -S spectrwm
+yay -S spectrwm
 ```
 
 As some configuration in Arch Linux has changed recently edit your local .spectrwm.conf file to set bar_font like this:
