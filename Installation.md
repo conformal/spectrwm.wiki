@@ -33,5 +33,11 @@ services.xserver.enable = true;
 # Enable spectrwm tiling window manager
 services.xserver.windowManager.spectrwm.enable = true;
 ```
+### NetBSD
+```
+pkgin in spectrwm
+```
+The example spectrwm.conf can be found at `/usr/pkg/share/examples/spectrwm/spectrwm.conf`
+
 ### macOS
 Please see [here](https://github.com/conformal/spectrwm/wiki/OSX)
