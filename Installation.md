@@ -4,15 +4,22 @@ Install dependencies:
 ```sh
 sudo apt install build-essential pkg-config libxcb1-dev libxcb-util-dev libxcb-randr0-dev libxcb-keysyms1-dev libxcb-icccm4-dev libxcb-xinput-dev libxcb-xtest0-dev libfontconfig1-dev libxft-dev libxcursor-dev libbsd-dev libx11-xcb-dev 
 ```
+
 Clone project:
 ```sh
 git clone https://github.com/conformal/spectrwm
 cd spectrwm/linux
 ```
+
 Build and Install:
 ```sh
 make
 sudo make install
+```
+
+Verify Installation:
+```sh
+spectrwm -v
 ```
 ---
 
